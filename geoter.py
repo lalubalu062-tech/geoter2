@@ -379,8 +379,6 @@ GEO_DATA = {
 
 DEFAULT_GEO = GEO_DATA["us"]
 
-}
-
 # ==========================================
 # 📱 ANDROID PROFILES (Chrome / Edge synced)
 # ==========================================
