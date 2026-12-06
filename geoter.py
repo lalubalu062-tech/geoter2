@@ -83,8 +83,8 @@ async def _apply_stealth_context(context, fp, tag=""):
 # ==========================================
 # ⚙️ SETTINGS (Termux X11 / Docker)
 # ==========================================
-TARGET_DOMAIN = "tooliyapooliya.blogspot.com"
-MAX_TABS = 2                 # Termux 6GB RAM / 2Gi Docker ke liye 2 safe hai
+TARGET_DOMAIN = "smartynews24.blogspot.com"
+MAX_TABS = 7                 # Termux 6GB RAM / 2Gi Docker ke liye 2 safe hai
 HEADLESS = False             # Docker/Cloud ke liye True, Termux:X11 ke liye False
 SINGLE_PROCESS = False       # Signal 9 crash aaye to True karein aur MAX_TABS = 1
 EXECUTABLE_PATH = None       # System chromium path dena ho to yahan set karein
