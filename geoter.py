@@ -140,26 +140,26 @@ async def _block_media_only(route):
 # 🌐 PROXIES
 # ==========================================
 RESIDENTIAL_PROXIES = {
-    "au": "http://f9tprtvt71-pool-res-country-AU-mode-query:5sihJ2fnZSufLmVb@2.59.171.104:9999",
-    "it": "http://f9tprtvt71-pool-res-country-IT-mode-query:5sihJ2fnZSufLmVb@2.59.171.104:9999",
-    "ca": "http://f9tprtvt71-pool-res-country-CA-mode-query:5sihJ2fnZSufLmVb@175.110.115.153:9999",
-    "fr": "http://f9tprtvt71-pool-res-country-FR-mode-query:5sihJ2fnZSufLmVb@175.110.115.169:9999",
-    "ma": "http://f9tprtvt71-pool-res-country-MA-mode-query:5sihJ2fnZSufLmVb@185.132.133.7:9999",
-    "nl": "http://f9tprtvt71-pool-res-country-NL-mode-query:5sihJ2fnZSufLmVb@190.2.137.56:9999",
+    "au": "http://7tlmuevtum-pool-res-country-AU-mode-query:t8tlMH2Dc552sytz@185.100.232.75:9999",
+    "it": "http://7tlmuevtum-pool-res-country-IT-mode-query-os-windows:t8tlMH2Dc552sytz@2.59.171.104:9999",
+    "ca": "http://7tlmuevtum-pool-res-country-CA-mode-query-os-windows:t8tlMH2Dc552sytz@185.132.133.7:9999",
+    "fr": "http://7tlmuevtum-pool-res-country-FR-mode-query:t8tlMH2Dc552sytz@89.38.99.96:9999",
+    "ma": "http://7tlmuevtum-pool-res-country-MA-mode-query:t8tlMH2Dc552sytz@89.38.99.96:9999",
+    "nl": "http://7tlmuevtum-pool-res-country-NL-mode-query:t8tlMH2Dc552sytz@185.100.232.75:9999",
 }
 
 MOBILE_PROXIES = {
-    "us": "http://f9tprtvt71-pool-mobile-country-US-mode-query:5sihJ2fnZSufLmVb@62.112.8.229:9999",
-    "ma": "http://f9tprtvt71-pool-mobile-country-MA-mode-query:5sihJ2fnZSufLmVb@185.185.49.23:9999",
-    "it": "http://f9tprtvt71-pool-mobile-country-IT-mode-query:5sihJ2fnZSufLmVb@185.185.49.23:9999",
-    "nl": "http://f9tprtvt71-pool-mobile-country-NL-mode-query:5sihJ2fnZSufLmVb@212.8.249.134:9999",
-    "de": "http://f9tprtvt71-pool-mobile-country-DE-mode-query:5sihJ2fnZSufLmVb@109.236.82.42:9999",
-    "ru": "http://f9tprtvt71-pool-mobile-country-RU-mode-query:5sihJ2fnZSufLmVb@109.236.84.23:9999",
-    "au": "http://f9tprtvt71-pool-mobile-country-AU-mode-query:5sihJ2fnZSufLmVb@89.39.105.78:9999",
-    "pl": "http://f9tprtvt71-pool-mobile-country-PL-mode-query:5sihJ2fnZSufLmVb@2.59.171.104:9999",
-    "gr": "http://f9tprtvt71-pool-mobile-country-GR-mode-query:5sihJ2fnZSufLmVb@185.185.49.23:9999",
-    "ch": "http://f9tprtvt71-pool-mobile-country-CH-mode-query:5sihJ2fnZSufLmVb@89.39.105.78:9999",
-    "sa": "http://f9tprtvt71-pool-mobile-country-SA-mode-query:5sihJ2fnZSufLmVb@89.38.99.96:9999",
+    "us": "http://7tlmuevtum-pool-mobile-country-US-mode-query:t8tlMH2Dc552sytz@175.110.115.153:9999",
+    "ma": "http://7tlmuevtum-pool-mobile-country-MA-mode-query:t8tlMH2Dc552sytz@93.190.138.149:9999",
+    "it": "http://7tlmuevtum-pool-mobile-country-IT-mode-query:t8tlMH2Dc552sytz@89.38.99.96:9999",
+    "nl": "http://7tlmuevtum-pool-mobile-country-NL-mode-query:t8tlMH2Dc552sytz@89.39.105.78:9999",
+    "de": "http://7tlmuevtum-pool-mobile-country-DE-mode-query:t8tlMH2Dc552sytz@175.110.115.169:9999",
+    "ru": "http://7tlmuevtum-pool-mobile-country-RU-mode-query:t8tlMH2Dc552sytz@190.2.155.93:9999",
+    "au": "http://7tlmuevtum-pool-mobile-country-AU-mode-query:t8tlMH2Dc552sytz@185.100.232.75:9999",
+    "jp": "http://7tlmuevtum-pool-mobile-country-JP-mode-query:t8tlMH2Dc552sytz@93.190.141.57:9999",
+    "ch": "http://7tlmuevtum-pool-mobile-country-CH-mode-query:t8tlMH2Dc552sytz@62.112.8.229:9999",
+    "za": "http://7tlmuevtum-pool-mobile-country-ZA-mode-query:t8tlMH2Dc552sytz@212.8.249.134:9999",
+    "cl": "http://7tlmuevtum-pool-mobile-country-CL-mode-query:t8tlMH2Dc552sytz@190.2.137.56:9999",
 }
 
 # ==========================================
