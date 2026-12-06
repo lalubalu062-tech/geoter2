@@ -139,27 +139,12 @@ async def _block_media_only(route):
 # ==========================================
 # 🌐 PROXIES
 # ==========================================
-RESIDENTIAL_PROXIES = {
-    "au": "http://7tlmuevtum-pool-res-country-AU-mode-query:t8tlMH2Dc552sytz@185.100.232.75:9999",
-    "it": "http://7tlmuevtum-pool-res-country-IT-mode-query-os-windows:t8tlMH2Dc552sytz@2.59.171.104:9999",
+RESIDENTIAL_PROXIES = { 
     "ca": "http://7tlmuevtum-pool-res-country-CA-mode-query-os-windows:t8tlMH2Dc552sytz@185.132.133.7:9999",
-    "fr": "http://7tlmuevtum-pool-res-country-FR-mode-query:t8tlMH2Dc552sytz@89.38.99.96:9999",
-    "ma": "http://7tlmuevtum-pool-res-country-MA-mode-query:t8tlMH2Dc552sytz@89.38.99.96:9999",
-    "nl": "http://7tlmuevtum-pool-res-country-NL-mode-query:t8tlMH2Dc552sytz@185.100.232.75:9999",
 }
 
 MOBILE_PROXIES = {
-    "us": "http://7tlmuevtum-pool-mobile-country-US-mode-query:t8tlMH2Dc552sytz@175.110.115.153:9999",
-    "ma": "http://7tlmuevtum-pool-mobile-country-MA-mode-query:t8tlMH2Dc552sytz@93.190.138.149:9999",
-    "it": "http://7tlmuevtum-pool-mobile-country-IT-mode-query:t8tlMH2Dc552sytz@89.38.99.96:9999",
-    "nl": "http://7tlmuevtum-pool-mobile-country-NL-mode-query:t8tlMH2Dc552sytz@89.39.105.78:9999",
-    "de": "http://7tlmuevtum-pool-mobile-country-DE-mode-query:t8tlMH2Dc552sytz@175.110.115.169:9999",
-    "ru": "http://7tlmuevtum-pool-mobile-country-RU-mode-query:t8tlMH2Dc552sytz@190.2.155.93:9999",
-    "au": "http://7tlmuevtum-pool-mobile-country-AU-mode-query:t8tlMH2Dc552sytz@185.100.232.75:9999",
-    "jp": "http://7tlmuevtum-pool-mobile-country-JP-mode-query:t8tlMH2Dc552sytz@93.190.141.57:9999",
-    "ch": "http://7tlmuevtum-pool-mobile-country-CH-mode-query:t8tlMH2Dc552sytz@62.112.8.229:9999",
-    "za": "http://7tlmuevtum-pool-mobile-country-ZA-mode-query:t8tlMH2Dc552sytz@212.8.249.134:9999",
-    "cl": "http://7tlmuevtum-pool-mobile-country-CL-mode-query:t8tlMH2Dc552sytz@190.2.137.56:9999",
+    "ca": "http://7tlmuevtum-pool-mobile-country-CA-mode-query:t8tlMH2Dc552sytz@185.185.49.23:9999",
 }
 
 # ==========================================
