@@ -145,7 +145,6 @@ RESIDENTIAL_PROXIES = {
 }
 
 MOBILE_PROXIES = {
-    "ca": "http://adzg8vszff-pool-mobile-country-CA-mode-query-os-android:kL0pd8vObNmLdeFu@89.38.99.96:9999",
     "de": "http://adzg8vszff-pool-mobile-country-DE-mode-query:kL0pd8vObNmLdeFu@185.100.232.75:9999",
     "au": "http://adzg8vszff-pool-mobile-country-AU-mode-query:kL0pd8vObNmLdeFu@93.190.141.105:9999",
     "it": "http://adzg8vszff-pool-mobile-country-IT-mode-query:kL0pd8vObNmLdeFu@89.38.99.96:9999",
