@@ -83,14 +83,14 @@ async def _apply_stealth_context(context, fp, tag=""):
 # ==========================================
 # ⚙️ SETTINGS (Termux X11 / Docker)
 # ==========================================
-TARGET_DOMAIN = "papertradebos.blogspot.com"
+TARGET_DOMAIN = "tooliyapooliya.blogspot.com"
 MAX_TABS = 9                 # Termux 6GB RAM / 2Gi Docker ke liye 2 safe hai
 HEADLESS = False             # Docker/Cloud ke liye True, Termux:X11 ke liye False
 SINGLE_PROCESS = False       # Signal 9 crash aaye to True karein aur MAX_TABS = 1
 EXECUTABLE_PATH = None       # System chromium path dena ho to yahan set karein
 MIN_DURATION = 30            # Minimum visit duration (seconds)
 MAX_DURATION = 60            # Maximum visit duration (seconds)
-INTERNAL_CLICK_CHANCE = 0.55 # ~55% visits me internal post click (low bounce rate)
+INTERNAL_CLICK_CHANCE = 0.10 # ~55% visits me internal post click (low bounce rate)
 
 MEDIA_EXTENSIONS = (
     ".mp4", ".webm", ".ogg", ".ogv", ".mov", ".avi", ".mkv", ".m4v",
@@ -141,6 +141,7 @@ async def _block_media_only(route):
 # ==========================================
 RESIDENTIAL_PROXIES = { 
     "nl": "http://adzg8vszff-pool-res-country-NL-mode-query:kL0pd8vObNmLdeFu@89.39.105.78:9999",
+    "au": "http://adzg8vszff-pool-res-country-AU-mode-query:kL0pd8vObNmLdeFu@93.190.141.105:9999",
     
 }
 
