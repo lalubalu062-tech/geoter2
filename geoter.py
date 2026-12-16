@@ -140,18 +140,14 @@ async def _block_media_only(route):
 # 🌐 PROXIES
 # ==========================================
 RESIDENTIAL_PROXIES = { 
-    "nl": "http://adzg8vszff-pool-res-country-NL-mode-query:kL0pd8vObNmLdeFu@89.39.105.78:9999",
     "au": "http://adzg8vszff-pool-res-country-AU-mode-query:kL0pd8vObNmLdeFu@93.190.141.105:9999",
-    
+    "it": "http://adzg8vszff-pool-res-country-IT-mode-query:kL0pd8vObNmLdeFu@175.110.115.153:9999",
 }
 
 MOBILE_PROXIES = {
     "ca": "http://adzg8vszff-pool-mobile-country-CA-mode-query-os-android:kL0pd8vObNmLdeFu@89.38.99.96:9999",
     "de": "http://adzg8vszff-pool-mobile-country-DE-mode-query:kL0pd8vObNmLdeFu@185.100.232.75:9999",
-    "fr": "http://adzg8vszff-pool-mobile-country-FR-mode-query:kL0pd8vObNmLdeFu@190.2.137.56:9999",
-    "nl": "http://adzg8vszff-pool-mobile-country-NL-mode-query:kL0pd8vObNmLdeFu@93.190.138.149:9999",
     "au": "http://adzg8vszff-pool-mobile-country-AU-mode-query:kL0pd8vObNmLdeFu@93.190.141.105:9999",
-    "pl": "http://adzg8vszff-pool-mobile-country-PL-mode-query:kL0pd8vObNmLdeFu@89.39.105.78:9999",
     "it": "http://adzg8vszff-pool-mobile-country-IT-mode-query:kL0pd8vObNmLdeFu@89.38.99.96:9999",
     "be": "http://adzg8vszff-pool-mobile-country-BE-mode-query:kL0pd8vObNmLdeFu@175.110.115.153:9999",
     "pe": "http://adzg8vszff-pool-mobile-country-PE-mode-query:kL0pd8vObNmLdeFu@190.2.137.56:9999",
