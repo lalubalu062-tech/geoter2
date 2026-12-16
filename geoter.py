@@ -83,7 +83,7 @@ async def _apply_stealth_context(context, fp, tag=""):
 # ==========================================
 # ⚙️ SETTINGS (Termux X11 / Docker)
 # ==========================================
-TARGET_DOMAIN = "cryptohustlerhifi.blogspot.com"
+TARGET_DOMAIN = "papertradebos.blogspot.com"
 MAX_TABS = 9                 # Termux 6GB RAM / 2Gi Docker ke liye 2 safe hai
 HEADLESS = False             # Docker/Cloud ke liye True, Termux:X11 ke liye False
 SINGLE_PROCESS = False       # Signal 9 crash aaye to True karein aur MAX_TABS = 1
@@ -140,21 +140,31 @@ async def _block_media_only(route):
 # 🌐 PROXIES
 # ==========================================
 RESIDENTIAL_PROXIES = { 
-    "ca": "http://7tlmuevtum-pool-res-country-CA-mode-query-os-windows:t8tlMH2Dc552sytz@185.132.133.7:9999",
+    "nl": "http://adzg8vszff-pool-res-country-NL-mode-query:kL0pd8vObNmLdeFu@89.39.105.78:9999",
+    
 }
 
 MOBILE_PROXIES = {
-    "ca": "http://7tlmuevtum-pool-mobile-country-CA-mode-query:t8tlMH2Dc552sytz@185.185.49.23:9999",
+    "ca": "http://adzg8vszff-pool-mobile-country-CA-mode-query-os-android:kL0pd8vObNmLdeFu@89.38.99.96:9999",
+    "de": "http://adzg8vszff-pool-mobile-country-DE-mode-query:kL0pd8vObNmLdeFu@185.100.232.75:9999",
+    "fr": "http://adzg8vszff-pool-mobile-country-FR-mode-query:kL0pd8vObNmLdeFu@190.2.137.56:9999",
+    "nl": "http://adzg8vszff-pool-mobile-country-NL-mode-query:kL0pd8vObNmLdeFu@93.190.138.149:9999",
+    "au": "http://adzg8vszff-pool-mobile-country-AU-mode-query:kL0pd8vObNmLdeFu@93.190.141.105:9999",
+    "pl": "http://adzg8vszff-pool-mobile-country-PL-mode-query:kL0pd8vObNmLdeFu@89.39.105.78:9999",
+    "it": "http://adzg8vszff-pool-mobile-country-IT-mode-query:kL0pd8vObNmLdeFu@89.38.99.96:9999",
+    "be": "http://adzg8vszff-pool-mobile-country-BE-mode-query:kL0pd8vObNmLdeFu@175.110.115.153:9999",
+    "pe": "http://adzg8vszff-pool-mobile-country-PE-mode-query:kL0pd8vObNmLdeFu@190.2.137.56:9999",
+    
 }
 
 # ==========================================
 # 🔗 REFERRAL (Origin-only + Natural Ratio)
 # ==========================================
 REFERRAL_SOURCES = [
-    ("Google",    30, "https://www.google.com/",    "https://www.google.com/"),
+    ("Google",    10, "https://www.google.com/",    "https://www.google.com/"),
     ("Facebook",  25, "https://lm.facebook.com/",   "https://l.facebook.com/"),
     ("Direct",    20, None,                         None),
-    ("Instagram", 10, "https://l.instagram.com/",   "https://l.instagram.com/"),
+    ("Instagram", 25, "https://l.instagram.com/",   "https://l.instagram.com/"),
     ("YouTube",    7, "https://m.youtube.com/",     "https://www.youtube.com/"),
     ("Twitter/X",  5, "https://t.co/",              "https://t.co/"),
     ("Pinterest",  3, "https://www.pinterest.com/", "https://www.pinterest.com/"),
